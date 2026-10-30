@@ -10,7 +10,7 @@ import ProfileViewTracker from '@/components/ProfileViewTracker';
 import TrackableLink from '@/components/TrackableLink';
 import { localBusinessSchema, breadcrumbSchema, ogMeta } from '@/lib/seo';
 
-export const revalidate = 3600;
+export const revalidate = 3600; // Updated Oct 26 2026 - Superior Fence description refresh
 
 interface PageProps {
   params: Promise<{ slug: string }>;
