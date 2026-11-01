@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'aluminum-fence-vs-wrought-iron',
+    title: 'Aluminum Fence vs Wrought Iron: Which Is Best for You?',
+    excerpt: 'Comparing aluminum and wrought iron fences? Discover the key differences in cost, durability, and style to choose the right fit for your home.',
+    date: 'November 1, 2026',
+    isoDate: '2026-11-01',
+    category: 'Materials',
+    readTime: '8 min read',
+    metaDescription: 'Aluminum fence vs wrought iron: compare cost, durability, maintenance, and style to find the best fencing option for your property.',
+  },
+  {
     slug: 'best-fence-options-for-corner-lots',
     title: 'Best Fence Options for Corner Lots: A Complete Guide',
     excerpt: 'Corner lots come with unique fencing challenges. Discover the best fence styles that balance privacy, curb appeal, and local regulations.',
