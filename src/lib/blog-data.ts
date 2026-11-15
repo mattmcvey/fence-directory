@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'fence-staining-and-painting-guide',
+    title: 'Fence Staining And Painting Guide: Tips for Lasting Results',
+    excerpt: 'Learn how to stain or paint your fence like a pro with this step-by-step guide covering prep, products, and techniques for a durable finish.',
+    date: 'November 15, 2026',
+    isoDate: '2026-11-15',
+    category: 'Fencing Tips',
+    readTime: '8 min read',
+    metaDescription: 'Discover expert tips for fence staining and painting, including prep steps, product picks, and techniques to protect and beautify your fence.',
+  },
+  {
     slug: 'aluminum-fence-vs-wrought-iron',
     title: 'Aluminum Fence vs Wrought Iron: Which Is Best for You?',
     excerpt: 'Comparing aluminum and wrought iron fences? Discover the key differences in cost, durability, and style to choose the right fit for your home.',

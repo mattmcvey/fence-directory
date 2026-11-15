@@ -20,6 +20,7 @@ import CompositeFencingProsAndCons from './posts/composite-fencing-pros-and-cons
 import HowToFixALeaningFence from './posts/how-to-fix-a-leaning-fence';
 import BestFenceOptionsForCornerLots from './posts/best-fence-options-for-corner-lots';
 import AluminumFenceVsWroughtIron from './posts/aluminum-fence-vs-wrought-iron';
+import FenceStainingAndPaintingGuide from './posts/fence-staining-and-painting-guide';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -46,6 +47,7 @@ export function generateStaticParams() {
 }
 
 const POST_CONTENT: Record<string, React.ReactNode> = {
+  'fence-staining-and-painting-guide': <FenceStainingAndPaintingGuide />,
   'aluminum-fence-vs-wrought-iron': <AluminumFenceVsWroughtIron />,
   'best-fence-options-for-corner-lots': <BestFenceOptionsForCornerLots />,
   'how-to-fix-a-leaning-fence': <HowToFixALeaningFence />,
