@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'what-to-know-about-fence-easements-and-property-lines',
+    title: 'Fence Easements & Property Lines: What Homeowners Need to Know',
+    excerpt: 'Confused about where your yard ends and your neighbor\'s begins? Learn how fence easements and property lines actually work.',
+    date: 'December 2, 2026',
+    isoDate: '2026-12-02',
+    category: 'Hiring Tips',
+    readTime: '8 min read',
+    metaDescription: 'Learn how fence easements and property lines affect your land rights, boundary disputes, and fence placement before you build or buy.',
+  },
+  {
     slug: 'fence-staining-and-painting-guide',
     title: 'Fence Staining And Painting Guide: Tips for Lasting Results',
     excerpt: 'Learn how to stain or paint your fence like a pro with this step-by-step guide covering prep, products, and techniques for a durable finish.',
